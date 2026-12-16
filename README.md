@@ -1,16 +1,20 @@
-## Hi there 👋
+# Olá! Eu sou a Rosângela Rodrigues 👋
 
-<!--
-**rodriguespersonalizados2022-rgb/rodriguespersonalizados2022-rgb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Trabalho com fotografia, papelaria criativa e notícias do Distrito Federal.
 
-Here are some ideas to get you started:
+## Meus projetos
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Cerrado em Foco** — portal de notícias do DF: https://cerradoemfocodf.com.br
+- **Rosa Papelaria Criativa** — loja de arquivos digitais: https://www.rosapapelariacriativa.com.br
+- **Fotografia** — álbuns e venda de fotos de eventos: https://rosangelarodriguesfotografia.online
+- **Separador de Fotos Formatura** — separa as fotos da formatura por aluno, automaticamente: https://formaturaseparador.lovable.app
+
+## 🎁 Convite: conheça o Muse
+
+Confira o Muse, um agente pessoal de IA. Resgate meu código nas Configurações dentro de 48 horas após entrar e ganharemos 1 bilhão de tokens do Muse.
+
+### Código: `6VOCKF`
+
+👉 Entre por aqui: https://muse.ai/join
+
+Depois de entrar, vá em **Configurações** e resgate o código **6VOCKF** em até 48 horas.
